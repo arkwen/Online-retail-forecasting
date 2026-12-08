@@ -1,11 +1,8 @@
 [project]
 name = "online-retail-forecasting"
 version = "0.1.0"
-description = "Add your description here"
+description = "Time-series forecasting for Online Retail sales at daily, weekly and monthly frequencies"
 readme = "README.md"
-authors = [
-    { name = "Ваше Имя", email = "ruslan.arkwen@gmail.com" }
-]
 requires-python = ">=3.12"
 dependencies = []
 
